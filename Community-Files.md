@@ -1,0 +1,1 @@
+[Data Operations Knowledge Base](https://docs.google.com/spreadsheets/d/1-prxLy1QLE5ZNAxCRbSAav4wYGkHk00OPr5A-p_3No8/edit?gid=0#gid=0) - This is our famous file where we collect a list of companies we think have data operations teams, and also the raw data of titles collected and later used in the Title Taxonomy project
