@@ -11,6 +11,8 @@ There were many challenges - we don’t have a clear title in most companies, so
 So without further ado, with beginning of 2023 data, here are the results.
 
 ![](https://github.com/DataOperationsIL/CommunityWiki/blob/main/Images/Capture.JPG.jpg)
-![](https://drive.google.com/file/d/1DXZ2CELp17-B9ym3V-qaIznrPdenN0Ur/view?usp=drive_link)
-![](https://drive.google.com/file/d/1tn7Y4zSi5Ft4OB3xoIBPguFpgG8xihp4/view?usp=drive_link)
+![](https://github.com/DataOperationsIL/CommunityWiki/blob/main/Images/Captu2re.JPG.jpg)
+![](https://github.com/DataOperationsIL/CommunityWiki/blob/main/Images/5Capture.JPG.jpg)
+![](https://github.com/DataOperationsIL/CommunityWiki/blob/main/Images/1.JPG.jpg)
+![](https://github.com/DataOperationsIL/CommunityWiki/blob/main/Images/2.JPG.jpg)
 
