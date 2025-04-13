@@ -26,7 +26,7 @@
     
     ## Histogram of our salary values:
     
-    ![image.png](image.png)
+    ![](https://github.com/DataOperationsIL/CommunityWiki/blob/main/Images/image.png)
     
     | Type of Workplace | Experience | Range | Median | Comment |
     | --- | --- | --- | --- | --- |
@@ -47,11 +47,11 @@
     
     ## A Few Interesting Bar Graphs
     
-    ![image.png](image%201.png)
+    ![](https://github.com/DataOperationsIL/CommunityWiki/blob/main/Images/image%20(1).png)
     
-    ![image.png](image%202.png)
+    ![](https://github.com/DataOperationsIL/CommunityWiki/blob/main/Images/image%20(2).png)
     
-    ![image.png](image%203.png)
+    ![](https://github.com/DataOperationsIL/CommunityWiki/blob/main/Images/image%20(3).png)
     
     *Definition of technical skills:
     
@@ -63,9 +63,9 @@
     
     Very Technical: I'm proficient in coding and can do automation/data engineering tasks
     
-    ![image.png](image%204.png)
+    ![](https://github.com/DataOperationsIL/CommunityWiki/blob/main/Images/image%20(4).png)
     
-    ![image.png](image%205.png)
+    ![](https://github.com/DataOperationsIL/CommunityWiki/blob/main/Images/image%20(5).png)
     
 - People Managers
     
