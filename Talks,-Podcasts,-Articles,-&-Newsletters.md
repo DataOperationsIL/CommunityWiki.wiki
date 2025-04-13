@@ -1,9 +1,9 @@
 ## Talks
-[[Doctor-In-The-Loop: Interactive Machine Learning in Healthcare AI - Talk by Rachel Wities. Haya-Data 2021](https://www.youtube.com/watch?v=FrkZXgR-RW0&ab_channel=hayaData)](https://www.youtube.com/watch?v=FrkZXgR-RW0&ab_channel=hayaData)
+[Doctor-In-The-Loop: Interactive Machine Learning in Healthcare AI - Talk by Rachel Wities. Haya-Data 2021](https://www.youtube.com/watch?v=FrkZXgR-RW0&ab_channel=hayaData)
 
-[[3 Ways to Better Leverage Your Data Operations Manager - Talk by Danielle Menuhin, Haya-Data 2023](https://www.youtube.com/watch?v=CA8S-Lt-lAs)](https://www.youtube.com/watch?v=CA8S-Lt-lAs)
+[3 Ways to Better Leverage Your Data Operations Manager - Talk by Danielle Menuhin, Haya-Data 2023](https://www.youtube.com/watch?v=CA8S-Lt-lAs)
 
-[[The Hitchhiker’s Guide to Labeled Data Quality - Talk by Danielle Menuhin, PyWeb Online Meetup, March 2025](https://www.youtube.com/watch?v=8j9cMeQ_-ck&ab_channel=CodeMaveninHebrew-%D7%9E%D7%91%D7%99%D7%A0%D7%99%D7%A7%D7%95%D7%93%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA)](https://www.youtube.com/watch?v=8j9cMeQ_-ck&ab_channel=CodeMaveninHebrew-%D7%9E%D7%91%D7%99%D7%A0%D7%99%D7%A7%D7%95%D7%93%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA)
+[The Hitchhiker’s Guide to Labeled Data Quality - Talk by Danielle Menuhin, PyWeb Online Meetup, March 2025](https://www.youtube.com/watch?v=8j9cMeQ_-ck&ab_channel=CodeMaveninHebrew-%D7%9E%D7%91%D7%99%D7%A0%D7%99%D7%A7%D7%95%D7%93%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA)
 
 
 ## Podcasts
