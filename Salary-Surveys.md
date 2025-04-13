@@ -9,7 +9,7 @@
 ## Our many thanks for enabling this survey go out to:
 
 - **The people who responded**. Thank you so much for sharing this info with us, if we had a way to know who you are we would thank every one of you personally.
-- [[ChatGPT](https://chatgpt.com/)](https://chatgpt.com/) and [[Claude](https://claude.ai/)](https://claude.ai/) for their marvelous assistance in putting this report together
+- [ChatGPT](https://chatgpt.com/) and [Claude](https://claude.ai/) for their marvelous assistance in putting this report together
 - The long list of community members who gave feedback and helped shape this report - there are too many to note individually, so we will note those who spent a lot of time on this report: Danielle Menuhin, Ben Ben David, Gal Voldman, Ziv Tubi, Omer Libchik, Dina Gordon, and many others!
 
 - General Overview
