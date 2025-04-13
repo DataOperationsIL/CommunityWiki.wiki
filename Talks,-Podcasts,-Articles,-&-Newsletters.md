@@ -28,11 +28,11 @@ The Future of AI - What is DataPrepOps? w/ Jennifer Prendki [Spotify](https://op
 
 **[The Data Tagging Bible: How to Tag Data for Supervised ML Product](https://medium.com/@ofirziv/the-data-tagging-bible-how-to-tag-data-for-supervised-ml-product-cb3e7aa6ec0d)**, Ofir Ziv, January 2024
 
-[[Data Bakery - Blog by one of our community’s data operations professionals](https://www.notion.so/Data-bakery-blog-9dfa142e99c343e0be69f03dccf8e234?pvs=21)](https://www.notion.so/Data-bakery-blog-9dfa142e99c343e0be69f03dccf8e234?pvs=21)
+[Data Bakery - Blog by one of our community’s data operations professionals](https://www.notion.so/Data-bakery-blog-9dfa142e99c343e0be69f03dccf8e234?pvs=21)
 
-[[Data Annotation Tools: Comparing Top Solutions](https://labelyourdata.com/articles/data-annotation/tools?utm_campaign=blog&utm_medium=email&utm_source=newsletter)](https://labelyourdata.com/articles/data-annotation/tools?utm_campaign=blog&utm_medium=email&utm_source=newsletter)
+[Data Annotation Tools: Comparing Top Solutions](https://labelyourdata.com/articles/data-annotation/tools?utm_campaign=blog&utm_medium=email&utm_source=newsletter)
 
-[[What is DataOps? (IBM website)](https://www.ibm.com/topics/dataops)](https://www.ibm.com/topics/dataops)
+[What is DataOps? (IBM website)](https://www.ibm.com/topics/dataops)
 
 ## Relevant Newsletters
 [Machine & Deep Learning Israel](https://machinelearning.us13.list-manage.com/subscribe?u=535586dc8dfc1ca3686c54762&id=fb9d98516f) - This is the newsletter from the largest Israeli AI and ML Facebook group with highlights from the group as well as job offers and meetups
