@@ -10,7 +10,7 @@ There were many challenges - we don’t have a clear title in most companies, so
 
 So without further ado, with beginning of 2023 data, here are the results.
 
-![](https://drive.google.com/file/d/19nPTyJNzLHxqKJX9vwNbGy_mpcvnCNZi/view?usp=drive_link)
+![](https://drive.google.com/drive/u/2/folders/1oRaIHgEkfR8QhsXr8b1qEUgzzcdvyphU)
 ![](https://drive.google.com/file/d/1DXZ2CELp17-B9ym3V-qaIznrPdenN0Ur/view?usp=drive_link)
 ![](https://drive.google.com/file/d/1tn7Y4zSi5Ft4OB3xoIBPguFpgG8xihp4/view?usp=drive_link)
 
