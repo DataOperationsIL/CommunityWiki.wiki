@@ -1,0 +1,45 @@
+## Talks
+[[Doctor-In-The-Loop: Interactive Machine Learning in Healthcare AI - Talk by Rachel Wities. Haya-Data 2021](https://www.youtube.com/watch?v=FrkZXgR-RW0&ab_channel=hayaData)](https://www.youtube.com/watch?v=FrkZXgR-RW0&ab_channel=hayaData)
+
+[[3 Ways to Better Leverage Your Data Operations Manager - Talk by Danielle Menuhin, Haya-Data 2023](https://www.youtube.com/watch?v=CA8S-Lt-lAs)](https://www.youtube.com/watch?v=CA8S-Lt-lAs)
+
+[[The Hitchhiker’s Guide to Labeled Data Quality - Talk by Danielle Menuhin, PyWeb Online Meetup, March 2025](https://www.youtube.com/watch?v=8j9cMeQ_-ck&ab_channel=CodeMaveninHebrew-%D7%9E%D7%91%D7%99%D7%A0%D7%99%D7%A7%D7%95%D7%93%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA)](https://www.youtube.com/watch?v=8j9cMeQ_-ck&ab_channel=CodeMaveninHebrew-%D7%9E%D7%91%D7%99%D7%A0%D7%99%D7%A7%D7%95%D7%93%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA)
+
+
+## Podcasts
+מה בתפקיד - עושים סדר בדאטה עם עומר ליבצ'יק - [Spotify](https://open.spotify.com/episode/39MyOBUELcn39EqDc5woiw?si=8fadbedb59134531&nd=1&dlsi=9162637a5cdf48ff), [Apple Podcasts](https://podcasts.apple.com/us/podcast/%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%A1%D7%93%D7%A8-%D7%91%D7%93%D7%90%D7%98%D7%94-%D7%A2%D7%9C-%D7%AA%D7%A4%D7%A7%D7%99%D7%93-%D7%94%D7%93%D7%90%D7%98%D7%94-%D7%90%D7%95%D7%A4%D7%A8%D7%99%D7%99%D7%A9%D7%A0%D7%A1/id1519281579?i=1000532467607)
+
+על למידה חיזוקית באימון מודלי שפה RLHF עם מייק - ExplAInable [Spotify](https://open.spotify.com/episode/11vYGqN4esa0qbNZQZRpFU?si=fb8e2f94cd9c4850&nd=1&dlsi=e99a189868bb48a1)
+
+על תפקיד הדטה אופריישנז עם דניאל מנוחין - Data Drivens [Spotify](https://open.spotify.com/episode/4OHWMruABie3JxMj8Jpxx3?si=859d4b64b80b4152) 
+
+The Future of AI - What is DataPrepOps? w/ Jennifer Prendki [Spotify](https://open.spotify.com/episode/?si=8rEAeLC3QQaH496NJKU9UA)
+
+איך נולדים נתונים מתויגים עם דניאל מנוחין - ExplAInable [Spotify](https://open.spotify.com/episode/1bFbZGJkLkTseIx54cBoS4)
+
+מדידת GenAI עם אסף בורד - ExplAInable [Spotify](https://open.spotify.com/episode/5vI1dDHDdl6QaeBmNomnXN)
+
+
+## Articles
+
+[**[Best Practices for Managing Data Annotation Projects by Tina Tseng, Amanda Stent, Domenic Maida](https://arxiv.org/abs/2009.11654)**](https://arxiv.org/abs/2009.11654), September 2020
+
+[[**Cognitive collaboration: Why humans and computers think better together](https://www2.deloitte.com/us/en/insights/deloitte-review/issue-20/augmented-intelligence-human-computer-collaboration.html)](https://www2.deloitte.com/us/en/insights/deloitte-review/issue-20/augmented-intelligence-human-computer-collaboration.html), January 2017**
+
+[**[The Data Tagging Bible: How to Tag Data for Supervised ML Product](https://medium.com/@ofirziv/the-data-tagging-bible-how-to-tag-data-for-supervised-ml-product-cb3e7aa6ec0d)**](https://medium.com/@ofirziv/the-data-tagging-bible-how-to-tag-data-for-supervised-ml-product-cb3e7aa6ec0d), Ofir Ziv, January 2024
+
+[[Data Bakery - Blog by one of our community’s data operations professionals](https://www.notion.so/Data-bakery-blog-9dfa142e99c343e0be69f03dccf8e234?pvs=21)](https://www.notion.so/Data-bakery-blog-9dfa142e99c343e0be69f03dccf8e234?pvs=21)
+
+[[Data Annotation Tools: Comparing Top Solutions](https://labelyourdata.com/articles/data-annotation/tools?utm_campaign=blog&utm_medium=email&utm_source=newsletter)](https://labelyourdata.com/articles/data-annotation/tools?utm_campaign=blog&utm_medium=email&utm_source=newsletter)
+
+[[What is DataOps? (IBM website)](https://www.ibm.com/topics/dataops)](https://www.ibm.com/topics/dataops)
+
+## Relevant Newsletters
+[Machine & Deep Learning Israel](https://machinelearning.us13.list-manage.com/subscribe?u=535586dc8dfc1ca3686c54762&id=fb9d98516f) - This is the newsletter from the largest Israeli AI and ML Facebook group with highlights from the group as well as job offers and meetups
+
+[DeepLearning.AI - The Batch](https://www.deeplearning.ai/the-batch/?utm_medium=email&_hsmi=270561883&_hsenc=p2ANqtz-88vsoR67SgjSlAlYyUQwMhLIPZqQ7Ky62J71xqgpeAIVVwKqYOY8RoR4qa_k_SuFatI1zXn_TdAI8QQNnzi_ZkvriXUNsMzw8h5CujgHM8AqLDKiU&utm_content=subscribe-cta&utm_source=thebatch) - "What matters in AI right now", Newsletter from the education technology company [DeepLearning.AI](http://deeplearning.ai/) with AI-related news from around the world. Articles, commentary and academic publications.
+
+[SwissCognitive](https://swisscognitive.us14.list-manage.com/subscribe?u=db344b4f38cbe151dcff98a27&id=8baf59472a) - “SwissCognitive is dedicated to informing the global audience about the latest cross-industry AI news. We focus on practical insights, research, development, challenges, and potentials of AI today and in the future. No robots. No terminators. No hocus-pocus. Scroll down to find leading daily news”
+
+[Artificial Intelligence](https://www.linkedin.com/newsletters/6598352935271358464/?midToken=AQE0Ppb7PaBW1A&midSig=2v9iaolzzwqGU1&trk=eml-email_series_follow_newsletter_01-newsletter_entity_lockup-0-newsletter_entity_cta&trkEmail=eml-email_series_follow_newsletter_01-newsletter_entity_lockup-0-newsletter_entity_cta-null-54ss14~llid6zt0~qi-null-null&eid=54ss14-llid6zt0-qi&otpToken=MTEwNDFlZTMxYjJjYzljMGI0MjQwNGVjNGYxY2UzYjM4ZmNhZDI0NjkxYWE4YzYxNzljMzA0NmQ0ZTVmNTRmYWZlZGZkY2IyNTFkMWNhZWI1YThkOWJlYzk1ZTY2ZmJkM2NjNDIwNjI2OGE1YjcyZjNiYjYsMSwx) - “The most important artificial intelligence and machine learning news and articles”
+
