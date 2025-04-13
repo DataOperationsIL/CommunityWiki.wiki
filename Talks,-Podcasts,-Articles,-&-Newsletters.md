@@ -22,11 +22,11 @@ The Future of AI - What is DataPrepOps? w/ Jennifer Prendki [Spotify](https://op
 
 ## Articles
 
-[**[Best Practices for Managing Data Annotation Projects by Tina Tseng, Amanda Stent, Domenic Maida](https://arxiv.org/abs/2009.11654)**](https://arxiv.org/abs/2009.11654), September 2020
+**[Best Practices for Managing Data Annotation Projects by Tina Tseng, Amanda Stent, Domenic Maida](https://arxiv.org/abs/2009.11654)**, September 2020
 
-[[**Cognitive collaboration: Why humans and computers think better together](https://www2.deloitte.com/us/en/insights/deloitte-review/issue-20/augmented-intelligence-human-computer-collaboration.html)](https://www2.deloitte.com/us/en/insights/deloitte-review/issue-20/augmented-intelligence-human-computer-collaboration.html), January 2017**
+[**Cognitive collaboration: Why humans and computers think better together](https://www2.deloitte.com/us/en/insights/deloitte-review/issue-20/augmented-intelligence-human-computer-collaboration.html), January 2017**
 
-[**[The Data Tagging Bible: How to Tag Data for Supervised ML Product](https://medium.com/@ofirziv/the-data-tagging-bible-how-to-tag-data-for-supervised-ml-product-cb3e7aa6ec0d)**](https://medium.com/@ofirziv/the-data-tagging-bible-how-to-tag-data-for-supervised-ml-product-cb3e7aa6ec0d), Ofir Ziv, January 2024
+**[The Data Tagging Bible: How to Tag Data for Supervised ML Product](https://medium.com/@ofirziv/the-data-tagging-bible-how-to-tag-data-for-supervised-ml-product-cb3e7aa6ec0d)**, Ofir Ziv, January 2024
 
 [[Data Bakery - Blog by one of our community’s data operations professionals](https://www.notion.so/Data-bakery-blog-9dfa142e99c343e0be69f03dccf8e234?pvs=21)](https://www.notion.so/Data-bakery-blog-9dfa142e99c343e0be69f03dccf8e234?pvs=21)
 
