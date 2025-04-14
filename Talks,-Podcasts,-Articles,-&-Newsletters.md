@@ -34,6 +34,8 @@ The Future of AI - What is DataPrepOps? w/ Jennifer Prendki [Spotify](https://op
 
 [What is DataOps? (IBM website)](https://www.ibm.com/topics/dataops)
 
+[Creating a LLM-as-a-Judge That Drives Business Results](https://hamel.dev/blog/posts/llm-judge/)
+
 ## Relevant Newsletters
 [Machine & Deep Learning Israel](https://machinelearning.us13.list-manage.com/subscribe?u=535586dc8dfc1ca3686c54762&id=fb9d98516f) - This is the newsletter from the largest Israeli AI and ML Facebook group with highlights from the group as well as job offers and meetups
 
