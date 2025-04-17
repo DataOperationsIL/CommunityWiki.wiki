@@ -4,6 +4,8 @@ We don’t really have dedicated courses yet, so we had to borrow from the data 
 
 [ChatGPT Prompt Engineering for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)
 
+[Prompt Engineering Google Course](https://github.com/DataOperationsIL/CommunityWiki/blob/main/22365_3_Prompt%20Engineering_v7%20(1).pdf)
+
 [Generative AI learning path](https://www.cloudskillsboost.google/journeys/118)
 
 [AI Product Management Specialization](https://www.coursera.org/specializations/ai-product-management-duke) - series of 3 courses that gives all the background and terminology on ML/AI
