@@ -4,7 +4,7 @@ We don’t really have dedicated courses yet, so we had to borrow from the data 
 
 [ChatGPT Prompt Engineering for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)
 
-[Prompt Engineering Google Course](https://github.com/DataOperationsIL/CommunityWiki/blob/main/22365_3_Prompt%20Engineering_v7%20(1).pdf)
+[Prompt Engineering Google Course](https://github.com/DataOperationsIL/CommunityWiki/blob/main/22365_3_Prompt%20Engineering_v7%20(1).pdf), more details about this course [here](https://indianexpress-com.cdn.ampproject.org/c/s/indianexpress.com/article/technology/artificial-intelligence/google-new-prompt-engineering-playbook-10-key-points-gemini-9942255/lite/).
 
 [Generative AI learning path](https://www.cloudskillsboost.google/journeys/118)
 
