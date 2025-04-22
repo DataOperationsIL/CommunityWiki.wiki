@@ -5,7 +5,7 @@
 
 [The Hitchhiker’s Guide to Labeled Data Quality - Talk by Danielle Menuhin, PyWeb Online Meetup, March 2025](https://www.youtube.com/watch?v=8j9cMeQ_-ck&ab_channel=CodeMaveninHebrew-%D7%9E%D7%91%D7%99%D7%A0%D7%99%D7%A7%D7%95%D7%93%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA)
 
-[Dynamic QA Sampling](https://docs.google.com/presentation/d/1_D9_XrPgMRBx_szGV_3hUeVyoDMbmt5aHJlWQRIc4so/edit?slide=id.p#slide=id.p), slides from the talk given by [Netanel Rosenstein](https://www.linkedin.com/in/netanel-rosenstein-5a168782/) in our online Data Quality meetup, 21.4.25
+[Dynamic QA Sampling](https://docs.google.com/presentation/d/1_D9_XrPgMRBx_szGV_3hUeVyoDMbmt5aHJlWQRIc4so/edit?slide=id.p#slide=id.p), slides from the talk given by [Netanel Rosenstein](https://www.linkedin.com/in/netanel-rosenstein-5a168782/) in our online Data Quality meetup, April 2025
 
 ## Podcasts
 מה בתפקיד - עושים סדר בדאטה עם עומר ליבצ'יק - [Spotify](https://open.spotify.com/episode/39MyOBUELcn39EqDc5woiw?si=8fadbedb59134531&nd=1&dlsi=9162637a5cdf48ff), [Apple Podcasts](https://podcasts.apple.com/us/podcast/%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%A1%D7%93%D7%A8-%D7%91%D7%93%D7%90%D7%98%D7%94-%D7%A2%D7%9C-%D7%AA%D7%A4%D7%A7%D7%99%D7%93-%D7%94%D7%93%D7%90%D7%98%D7%94-%D7%90%D7%95%D7%A4%D7%A8%D7%99%D7%99%D7%A9%D7%A0%D7%A1/id1519281579?i=1000532467607)
