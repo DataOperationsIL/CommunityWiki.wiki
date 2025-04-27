@@ -37,6 +37,8 @@ The Future of AI - What is DataPrepOps? w/ Jennifer Prendki [Spotify](https://op
 
 [Creating a LLM-as-a-Judge That Drives Business Results](https://hamel.dev/blog/posts/llm-judge/), Link came from [this Linkedin post](https://www.linkedin.com/feed/update/urn:li:activity:7316990930358525952/), which has some nice insights on using manual work in this process.
 
+[Ontology 101: What It Is, Why It Matters, and How to Use It](https://www.linkedin.com/pulse/ontology-101-what-why-matters-how-use-erik-lee-dzh6c/?trackingId=vANqt3VCTnekhcmVz69YHA%3D%3D), by Erik Lee, February 2025
+
 ## Relevant Newsletters
 [Machine & Deep Learning Israel](https://machinelearning.us13.list-manage.com/subscribe?u=535586dc8dfc1ca3686c54762&id=fb9d98516f) - This is the newsletter from the largest Israeli AI and ML Facebook group with highlights from the group as well as job offers and meetups
 
