@@ -5,7 +5,7 @@
 - [[Job Search Resources]]
 - [[Online Study Materials]]
 - [[Salary Surveys]]
-- [[Talks, Podcasts, Articles, & Newsletters]]
+- [[Talks, Podcasts, Articles, Blogs & Newsletters]]
 - [[Upcoming Events]]
 
 ---
