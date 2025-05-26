@@ -7,7 +7,9 @@
 
 [Dynamic QA Sampling](https://docs.google.com/presentation/d/1_D9_XrPgMRBx_szGV_3hUeVyoDMbmt5aHJlWQRIc4so/edit?slide=id.p#slide=id.p), slides from the talk given by [Netanel Rosenstein](https://www.linkedin.com/in/netanel-rosenstein-5a168782/) in our online Data Quality meetup, April 2025
 
-[When Al Needs a Human Assistant: How to Build Data Annotation Operations](https://www.youtube.com/watch?v=ZxaQHwT6Bps&ab_channel=CodeMaven), talk by Liz Polansky and Danielle Menuhin at Data TLV 2025 conference
+[When Al Needs a Human Assistant: How to Build Data Annotation Operations](https://www.youtube.com/watch?v=ZxaQHwT6Bps&ab_channel=CodeMaven), talk by Liz Polansky and Danielle Menuhin, May 2025
+
+[Taxonomies in the Age of AI: Showcasing The Data Operations Open Source Taxonomy](https://www.youtube.com/watch?v=CcnJymnFHzg&ab_channel=CodeMaveninHebrew-%D7%9E%D7%91%D7%99%D7%A0%D7%99%D7%A7%D7%95%D7%93%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA), talk by Noemie Guthmann , May 2025
 
 ## Podcasts
 מה בתפקיד - עושים סדר בדאטה עם עומר ליבצ'יק - [Spotify](https://open.spotify.com/episode/39MyOBUELcn39EqDc5woiw?si=8fadbedb59134531&nd=1&dlsi=9162637a5cdf48ff), [Apple Podcasts](https://podcasts.apple.com/us/podcast/%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%A1%D7%93%D7%A8-%D7%91%D7%93%D7%90%D7%98%D7%94-%D7%A2%D7%9C-%D7%AA%D7%A4%D7%A7%D7%99%D7%93-%D7%94%D7%93%D7%90%D7%98%D7%94-%D7%90%D7%95%D7%A4%D7%A8%D7%99%D7%99%D7%A9%D7%A0%D7%A1/id1519281579?i=1000532467607)
