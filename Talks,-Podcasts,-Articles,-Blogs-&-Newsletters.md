@@ -41,6 +41,8 @@ The Future of AI - What is DataPrepOps? w/ Jennifer Prendki [Spotify](https://op
 
 [Ontology 101: What It Is, Why It Matters, and How to Use It](https://www.linkedin.com/pulse/ontology-101-what-why-matters-how-use-erik-lee-dzh6c/?trackingId=vANqt3VCTnekhcmVz69YHA%3D%3D), by Erik Lee, February 2025
 
+[למי מתאים לעבוד בדטה אופריישנז?](https://www.mako.co.il/news-business/duns_100-podcasts/Article-2f23f945d370791027.htm?fbclid=IwZXh0bgNhZW0CMTEAAR4_mprbjZ3P7JgPLvQAGcb_5ZhDWG5iZ2l2Nhn6z-unvH85ooXajlV6he-mQg_aem_p3I-M2_d_NK9nAeK0AgRgg#), כתבה מהעיתונות, May 2025
+
 ## Blogs
 
 [The Accidental Taxonomist](https://accidental-taxonomist.blogspot.com/)
