@@ -10,7 +10,7 @@ Here are some resources gathered in our community:
 
 [Examples of Technical Tests](https://drive.google.com/drive/u/2/folders/1jvehdKK5yva6HNOUa3q4tfTzYhCjKY7O) for a data operations manager role
 
-List of recommended alert terms:
+### List of recommended alert terms:
 * Data operations (*)
 * Data collection (*)
 * Data quality (*)
