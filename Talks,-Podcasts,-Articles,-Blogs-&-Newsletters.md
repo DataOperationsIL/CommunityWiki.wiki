@@ -24,6 +24,8 @@ The Future of AI - What is DataPrepOps? w/ Jennifer Prendki [Spotify](https://op
 
 מדידת GenAI עם אסף בורד - ExplAInable [Spotify](https://open.spotify.com/episode/5vI1dDHDdl6QaeBmNomnXN)
 
+Data Operations for PMs (feat. Yael Firer) - מוצרלה - Mozzarella - A Product Management Podcase[Spotify](https://open.spotify.com/episode/7vkFu44KtJRNVCVlywYFKx?si=c482a303aa8848e7)
+
 
 ## Articles
 
