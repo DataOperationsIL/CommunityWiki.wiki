@@ -1,1 +1,1 @@
-No currently upcoming events :( Check back soon, there's always something brewing!
+[Data Operations IL: Challenges of Data Collection](https://lu.ma/h1ehjwnc) - Sunday, 7.9.25, UVeye Office, Tel Aviv
