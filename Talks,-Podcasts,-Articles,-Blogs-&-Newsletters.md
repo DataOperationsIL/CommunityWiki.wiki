@@ -26,6 +26,7 @@ The Future of AI - What is DataPrepOps? w/ Jennifer Prendki [Spotify](https://op
 
 Data Operations for PMs (feat. Yael Firer) - מוצרלה - Mozzarella - A Product Management Podcase[Spotify](https://open.spotify.com/episode/7vkFu44KtJRNVCVlywYFKx?si=c482a303aa8848e7)
 
+Inside the little-known expert network quietly training every frontier AI model|Garrett Lord (Handshake CEO) - Lenny's Podcast:Product|Career|Growth [Spotify](https://open.spotify.com/episode/4z2Y6F8cNy07WU1ZnGQQSb?si=EMEvhJ1GT8qmVgjsbxofBw&nd=1&dlsi=0c9b917278184490) - podcast episode covering labeling in LLM era
 
 ## Articles
 
