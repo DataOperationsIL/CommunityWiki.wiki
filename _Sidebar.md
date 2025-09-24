@@ -11,4 +11,4 @@
 ---
 
 # Community Projects
-- [Open Source Title Taxonomy Project](https://www.notion.so/Open-Source-Title-Taxonomy-Project-18c7459b3e23801a98d3c28046d838ff)
+- [Open Source Title Taxonomy Project](https://github.com/DataOperationsIL/TitleTaxonomy)
