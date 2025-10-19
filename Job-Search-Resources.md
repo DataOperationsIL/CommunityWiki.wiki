@@ -20,7 +20,7 @@ Here are some resources gathered in our community:
 * Data validation
 * Taxonomy
 * Ontology
-* AI Evaluation
+* AI Evaluation (*)
 
 (*) broad term that returns lots of irrelevant roles too
 
