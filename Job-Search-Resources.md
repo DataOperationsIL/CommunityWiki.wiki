@@ -20,5 +20,11 @@ Here are some resources gathered in our community:
 * Data validation
 * Taxonomy
 * Ontology
+* AI Evaluation
 
 (*) broad term that returns lots of irrelevant roles too
+
+
+### General Useful Job Search Tools:
+* CV GPT Optimizers: [Shahar Pollak's CV Optimizer](https://chatgpt.com/g/g-687d225e8adc81919aff5e893c7a12ee-shahar-s-cv-optimizer-pro), [Emil Rozenblat's CV Optimizer](https://chatgpt.com/g/g-6819e1bf4ea8819184797832a837463a-emils-cv-optimizer)
+* [LinkedIn Profile Feeback - GPT by Emil Rozenblat](https://chatgpt.com/g/g-685175ecb2748191a3c2ddf2378fa2fa-profile-feedback-coach)
