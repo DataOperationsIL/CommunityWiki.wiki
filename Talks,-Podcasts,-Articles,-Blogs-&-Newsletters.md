@@ -50,12 +50,15 @@ Inside the little-known expert network quietly training every frontier AI model|
 
 [למי מתאים לעבוד בדטה אופריישנז?](https://www.mako.co.il/news-business/duns_100-podcasts/Article-2f23f945d370791027.htm?fbclid=IwZXh0bgNhZW0CMTEAAR4_mprbjZ3P7JgPLvQAGcb_5ZhDWG5iZ2l2Nhn6z-unvH85ooXajlV6he-mQg_aem_p3I-M2_d_NK9nAeK0AgRgg#), כתבה מהעיתונות, May 2025
 
+
+
 ## Blogs
 
 [The Accidental Taxonomist](https://accidental-taxonomist.blogspot.com/)
 
 [Data Bakery - Blog by one of our community’s data operations professionals](https://www.notion.so/Data-bakery-blog-9dfa142e99c343e0be69f03dccf8e234?pvs=21)
 
+[Quality human data, engineered for scale](https://toloka.ai/blog/quality-loop/), blog post by Toloka
 
 ## Relevant Newsletters
 [Machine & Deep Learning Israel](https://machinelearning.us13.list-manage.com/subscribe?u=535586dc8dfc1ca3686c54762&id=fb9d98516f) - This is the newsletter from the largest Israeli AI and ML Facebook group with highlights from the group as well as job offers and meetups
