@@ -15,6 +15,8 @@
 
 [LLM Classification Chaos: How Embracing Complexity Improved Accuracy](https://www.youtube.com/watch?v=NiTTgeMbhkY&list=PLpvZKXAe7qlcTULzTx8rOJXIV43eENTR0&index=32), talk by Itay Vegh given at hayaData 2025 conference, September 2025
 
+[Evaluating Your AI Agent](https://www.youtube.com/watch?v=YmDAcbz1YSs&list=PLGVZCDnMOq0qYmteq4LNrLwN8c6Am9uDZ&index=4), talk by Shirli Di Castro Shashua & Linoy Cohen at PyData Tel Aviv 2025
+
 ## Podcasts
 מה בתפקיד - עושים סדר בדאטה עם עומר ליבצ'יק - [Spotify](https://open.spotify.com/episode/39MyOBUELcn39EqDc5woiw?si=8fadbedb59134531&nd=1&dlsi=9162637a5cdf48ff), [Apple Podcasts](https://podcasts.apple.com/us/podcast/%D7%A2%D7%95%D7%A9%D7%99%D7%9D-%D7%A1%D7%93%D7%A8-%D7%91%D7%93%D7%90%D7%98%D7%94-%D7%A2%D7%9C-%D7%AA%D7%A4%D7%A7%D7%99%D7%93-%D7%94%D7%93%D7%90%D7%98%D7%94-%D7%90%D7%95%D7%A4%D7%A8%D7%99%D7%99%D7%A9%D7%A0%D7%A1/id1519281579?i=1000532467607)
 
