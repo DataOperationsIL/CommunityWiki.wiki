@@ -28,3 +28,9 @@ Here are some resources gathered in our community:
 ### General Useful Job Search Tools:
 * CV GPT Optimizers: [Shahar Pollak's CV Optimizer](https://chatgpt.com/g/g-687d225e8adc81919aff5e893c7a12ee-shahar-s-cv-optimizer-pro), [Emil Rozenblat's CV Optimizer](https://chatgpt.com/g/g-6819e1bf4ea8819184797832a837463a-emils-cv-optimizer)
 * [LinkedIn Profile Feeback - GPT by Emil Rozenblat](https://chatgpt.com/g/g-685175ecb2748191a3c2ddf2378fa2fa-profile-feedback-coach)
+
+
+### Build Your Own Job Searching Agent in Gemini:
+* Go to the [Gemini page](https://gemini.google.com/)
+* Click Gems ---> Create new Gem
+* Ask your favorite AI to write you a Gemini gem system prompt according to your cv (for example the chat in [Google AI Studio](https://aistudio.google.com/) is highly recommended). Remember to specify: where you're looking, if it has to be hybrid/remote/etc, take an anti-title search approach. [An example of such a system prompt](https://github.com/DataOperationsIL/CommunityWiki/blob/main/job_search_gem_system_prompt_example.md)
