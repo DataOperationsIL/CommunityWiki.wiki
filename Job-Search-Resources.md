@@ -10,7 +10,6 @@ Here are some resources gathered in our community:
 
 [Examples of Technical Tests](https://drive.google.com/drive/u/2/folders/1jvehdKK5yva6HNOUa3q4tfTzYhCjKY7O) for a data operations manager role
 
-[Jobify](https://jobify360.co.il/), super recommended! Israeli governmental site. Upload your cv, and you get also data operations roles, and also other roles that could be a match based on your skills. Has also suggested results for career advancement.
 
 ### List of recommended alert terms:
 * Data operations (*)
@@ -30,6 +29,8 @@ Here are some resources gathered in our community:
 ### General Useful Job Search Tools:
 * CV GPT Optimizers: [Shahar Pollak's CV Optimizer](https://chatgpt.com/g/g-687d225e8adc81919aff5e893c7a12ee-shahar-s-cv-optimizer-pro), [Emil Rozenblat's CV Optimizer](https://chatgpt.com/g/g-6819e1bf4ea8819184797832a837463a-emils-cv-optimizer)
 * [LinkedIn Profile Feeback - GPT by Emil Rozenblat](https://chatgpt.com/g/g-685175ecb2748191a3c2ddf2378fa2fa-profile-feedback-coach)
+* [Tech CV Feedback](https://www.tech-cv.com/) - a tool created by an Israeli software engineer that gives automatic feedback on your CV and gives recommendations
+* [Jobify](https://jobify360.co.il/), super recommended! Israeli governmental site. Upload your cv, and you get also data operations roles, and also other roles that could be a match based on your skills. Has also suggested results for career advancement.
 
 
 ### Build Your Own Job Searching Agent in Gemini:
