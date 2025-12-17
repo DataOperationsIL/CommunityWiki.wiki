@@ -10,7 +10,7 @@ Here are some resources gathered in our community:
 
 [Examples of Technical Tests](https://drive.google.com/drive/u/2/folders/1jvehdKK5yva6HNOUa3q4tfTzYhCjKY7O) for a data operations manager role
 
-[Jobify](https://jobify360.co.il/), super recommended! Upload your cv, and you get also data operations roles, and also other roles that could be a match based on your skills. Has also suggested results for career advancement.
+[Jobify](https://jobify360.co.il/), super recommended! Israeli governmental site. Upload your cv, and you get also data operations roles, and also other roles that could be a match based on your skills. Has also suggested results for career advancement.
 
 ### List of recommended alert terms:
 * Data operations (*)
