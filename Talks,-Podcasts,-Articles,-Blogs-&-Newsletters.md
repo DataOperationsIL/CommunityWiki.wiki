@@ -34,6 +34,8 @@ Data Operations for PMs (feat. Yael Firer) - מוצרלה - Mozzarella - A Produ
 
 Inside the little-known expert network quietly training every frontier AI model|Garrett Lord (Handshake CEO) - Lenny's Podcast:Product|Career|Growth [Spotify](https://open.spotify.com/episode/4z2Y6F8cNy07WU1ZnGQQSb?si=EMEvhJ1GT8qmVgjsbxofBw&nd=1&dlsi=0c9b917278184490) - podcast episode covering labeling in LLM era
 
+הסוד מאחורי תיוג הנתונים: למה זה חשוב בעיקר עכשיו עם דניאל מנוחין - Data & AI with Mor Nitzan. [Spotify](https://creators.spotify.com/pod/profile/mor-nitzan/episodes/7---e3c51k6), [YouTube](https://www.youtube.com/watch?v=7yg-setLDyk&list=PLKQPCyxoLQwZ9J19Za5Z7LRrA60qHSVbo&index=10)
+
 ## Articles
 
 **[Best Practices for Managing Data Annotation Projects by Tina Tseng, Amanda Stent, Domenic Maida](https://arxiv.org/abs/2009.11654)**, September 2020
