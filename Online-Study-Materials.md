@@ -17,3 +17,4 @@ We don’t really have dedicated courses yet, so we had to borrow from the data 
 
 [DataOps Methodology Course (Coursera)](https://www.coursera.org/lecture/ibm-data-ops-methodology/dataops-methodology-summary-eKNYU) - The course is long and a bit repetitive, we will have a summary page here soon with the important bits
 
+[Agent Quality Whitepaper](https://www.kaggle.com/whitepaper-agent-quality) by Google, Nov 25
