@@ -38,3 +38,9 @@ Here are some resources gathered in our community:
 * Click Gems ---> Create new Gem, give it a name
 * Ask your favorite AI to write you a Gemini gem system prompt according to your CV (for example the chat in [Google AI Studio](https://aistudio.google.com/) is highly recommended). Remember to specify: where you're looking, if it has to be hybrid/remote/etc, take an anti-title search approach. [An example of such a system prompt](https://github.com/DataOperationsIL/CommunityWiki/blob/main/job_search_gem_system_prompt_example.md)
 * Paste your prompt in the Gem's instructions.  now you can play with the preview, or save it and start chatting
+
+
+
+### Job Search Knowledge Swap session
+* [YouTube Link](https://youtu.be/XIaXA9encbM)
+* [Slides](https://docs.google.com/presentation/d/1kBaIrebt1MDiuVs06TO2l7_gGEU4ttDCfmoFG_Uritg/edit?slide=id.p1#slide=id.p1)
