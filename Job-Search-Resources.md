@@ -6,7 +6,8 @@ Here are some resources gathered in our community:
 
 [Interview Questions](https://docs.google.com/spreadsheets/d/1I2zY4IoiTXWWD1hVr0ESPFpOZCQZ6eMDwGI65FlTxbE/edit?gid=0#gid=0) - Collected mostly from data operations manager role interviews
 
-[Data Operations Query in Secret Hunter](https://secrethunter.io/search?q=data+operations+or+data+labeling+or+data+annotation+or+data+collection+or+data+acquisition+or+data+QA+or+data+validation+or%C2%A0data%C2%A0curation+or+data+classification) - based on the [Title Taxonomy](https://www.notion.so/Open-Source-Title-Taxonomy-Project-18c7459b3e23801a98d3c28046d838ff?pvs=21) project, this query we think returns most/all data operations roles currently open, however it includes also irrelevant roles and roles that have been closed awhile back, so use with a grain of salt. Secret Hunter also has a personalized [Telegram Bot](https://secrethunter.io/telegram)
+[Secret Hunter](https://secrethunter.io) - Super recommended platform for searching jobs, in addition to Linkedin. You can create a saved search with everything you're looking for. Some recommended keywords to think about: data labeling, data steward, data operations, data annotation, data collection, ai operations, ai trainer/ai model trainer, data specialist, data governance, ai analyst, catalog operations, live operations.
+Secret Hunter also has telegram and Whatsapp bots you can check out.
 
 [Examples of Technical Tests](https://drive.google.com/drive/u/2/folders/1jvehdKK5yva6HNOUa3q4tfTzYhCjKY7O) for a data operations manager role
 
