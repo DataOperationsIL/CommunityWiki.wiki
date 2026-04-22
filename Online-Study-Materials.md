@@ -21,4 +21,4 @@ We don’t really have dedicated courses yet, so we had to borrow from the data 
 
 [Wikidata Ontology Course](https://www.wikidata.org/wiki/Wikidata:WikiProject_Ontology/Ontology_Course) - course given by Wikidata about their ontology, which includes a very detailed discussion of ontologies. All course slides are available. 
 
-[Understanding Agreement | Consensus vs. Pairwise](https://www.youtube.com/watch?v=ivT4UN5LzFw) - an explanatory video about how to measure agreement between annotators in a task
+[Understanding Agreement | Consensus vs. Pairwise](https://www.youtube.com/watch?v=ivT4UN5LzFw) - a tutorial video by Label Studio about how to measure agreement between annotators in a task
