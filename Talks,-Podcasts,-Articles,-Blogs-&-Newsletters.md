@@ -75,7 +75,12 @@ Inside the little-known expert network quietly training every frontier AI model|
 
 ## Relevant International Organizations
 [Connected Data](https://www.linkedin.com/company/connecteddataworld/)
+
 [AI Circle 1](https://www.linkedin.com/company/joinaicircle/)
+
 [AI Circle 2](https://www.linkedin.com/company/aicircle-dev/)
+
 [Data Gradient](https://www.linkedin.com/company/data-gradient/)
+
 [Human depth](https://www.linkedin.com/company/humandepth/)
+
