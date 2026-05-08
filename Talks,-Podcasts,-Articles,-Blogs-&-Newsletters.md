@@ -73,3 +73,9 @@ Inside the little-known expert network quietly training every frontier AI model|
 
 [Artificial Intelligence](https://www.linkedin.com/newsletters/6598352935271358464/?midToken=AQE0Ppb7PaBW1A&midSig=2v9iaolzzwqGU1&trk=eml-email_series_follow_newsletter_01-newsletter_entity_lockup-0-newsletter_entity_cta&trkEmail=eml-email_series_follow_newsletter_01-newsletter_entity_lockup-0-newsletter_entity_cta-null-54ss14~llid6zt0~qi-null-null&eid=54ss14-llid6zt0-qi&otpToken=MTEwNDFlZTMxYjJjYzljMGI0MjQwNGVjNGYxY2UzYjM4ZmNhZDI0NjkxYWE4YzYxNzljMzA0NmQ0ZTVmNTRmYWZlZGZkY2IyNTFkMWNhZWI1YThkOWJlYzk1ZTY2ZmJkM2NjNDIwNjI2OGE1YjcyZjNiYjYsMSwx) - “The most important artificial intelligence and machine learning news and articles”
 
+## Relevant International Organizations
+[Connected Data](https://www.linkedin.com/company/connecteddataworld/)
+[AI Circle 1](https://www.linkedin.com/company/joinaicircle/)
+[AI Circle 2](https://www.linkedin.com/company/aicircle-dev/)
+[Data Gradient](https://www.linkedin.com/company/data-gradient/)
+[Human depth](https://www.linkedin.com/company/humandepth/)
