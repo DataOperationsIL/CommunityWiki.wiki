@@ -54,7 +54,7 @@ Inside the little-known expert network quietly training every frontier AI model|
 
 [למי מתאים לעבוד בדטה אופריישנז?](https://www.mako.co.il/news-business/duns_100-podcasts/Article-2f23f945d370791027.htm?fbclid=IwZXh0bgNhZW0CMTEAAR4_mprbjZ3P7JgPLvQAGcb_5ZhDWG5iZ2l2Nhn6z-unvH85ooXajlV6he-mQg_aem_p3I-M2_d_NK9nAeK0AgRgg#), כתבה מהעיתונות, May 2025
 
-
+[Using Large Language Models to Generate, Validate, and Apply User Intent Taxonomies](https://arxiv.org/abs/2309.13063) paper from a bunch of authors about building taxonomies using LLMs and huma-in-the-loop, 2023
 
 ## Blogs
 
