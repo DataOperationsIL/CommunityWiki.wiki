@@ -1,3 +1,4 @@
+[Salary Survey 2026](https://github.com/DataOperationsIL/CommunityWiki/blob/main/SalarySurvery2026.md)
 
 [Salary Survey 2025](https://github.com/DataOperationsIL/CommunityWiki/blob/main/SalarySurvey2025.md)
 
