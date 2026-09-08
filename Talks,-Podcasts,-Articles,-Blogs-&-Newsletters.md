@@ -40,6 +40,8 @@ Inside the little-known expert network quietly training every frontier AI model|
 
 הסוד מאחורי תיוג הנתונים: למה זה חשוב בעיקר עכשיו עם דניאל מנוחין - Data & AI with Mor Nitzan. [Spotify](https://creators.spotify.com/pod/profile/mor-nitzan/episodes/7---e3c51k6), [YouTube](https://www.youtube.com/watch?v=7yg-setLDyk&list=PLKQPCyxoLQwZ9J19Za5Z7LRrA60qHSVbo&index=10)
 
+ האם לתת לאג'נט לתייג דאטה? על העתיד של הדאטה אופס עם דודי מזיה ודניאל מנוחין - Data & AI with Mor Nitzan [Spotify](https://open.spotify.com/show/1pEgPcvfSwMuAPq83tDmsI?si=6f07e1ae7c7c4766&nd=1&dlsi=c22fac1e5f3a4d02) , [YouTube](https://www.youtube.com/watch?v=Wi8xHKVIWVA)
+
 ## Articles
 
 **[Best Practices for Managing Data Annotation Projects by Tina Tseng, Amanda Stent, Domenic Maida](https://arxiv.org/abs/2009.11654)**, September 2020
